@@ -1,0 +1,24 @@
+{
+  "name": "mezmerdb",
+  "version": "1.0.0",
+  "description": "a lightweight database as a package wich can be installed and used in js projects",
+  "keywords": [
+    "mezmerdb",
+    "lightweight",
+    "database",
+    "json-db"
+  ],
+  "license": "ISC",
+  "author": "SHIBSUNDAR CHAKRABORTY",
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
